@@ -303,7 +303,7 @@
     "genero": "Femenino",
     "categoria": "Diseñador",
     "tipo": "Tester",
-    "precio": 49000,
+    "precio": 45000,
     "imagen": "/perfumes/testers/femenino/giorgio-armani-acqua-di-gioia-tester.jpg",
     "descripcion": "Fresca y luminosa con menta, limón y jazmín. Ligera y femenina."
   },
@@ -325,7 +325,7 @@
     "genero": "Femenino",
     "categoria": "Diseñador",
     "tipo": "Tester",
-    "precio": 57000,
+    "precio": 53000,
     "imagen": "/perfumes/testers/femenino/giorgio-armani-my-way-intense-tester.jpg",
     "descripcion": "Floral intensa con fondo cálido. Más profunda y duradera."
   },
@@ -336,7 +336,7 @@
     "genero": "Femenino",
     "categoria": "Diseñador",
     "tipo": "Tester",
-    "precio": 56000,
+    "precio": 52000,
     "imagen": "/perfumes/testers/femenino/giorgio-armani-my-way-nectar-tester.jpg",
     "descripcion": "Floral frutal dulce con aire de néctar. Suave, luminosa y envolvente."
   },
@@ -380,7 +380,7 @@
     "genero": "Femenino",
     "categoria": "Diseñador",
     "tipo": "Tester",
-    "precio": 58000,
+    "precio": 53000,
     "imagen": "/perfumes/testers/femenino/giorgio-armani-si-passione-red-musk-tester.jpg",
     "descripcion": "Floral con almizcle rojo. Sensual, cálida y envolvente."
   },
@@ -468,7 +468,7 @@
     "genero": "Femenino",
     "categoria": "Diseñador",
     "tipo": "Tester",
-    "precio": 21000,
+    "precio": 16000,
     "imagen": "/perfumes/testers/femenino/jesus-del-pozo-halloween-tester.jpg",
     "descripcion": "El clásico de Halloween: dulce, frutal y misteriosa."
   },
@@ -853,7 +853,7 @@
     "genero": "Femenino",
     "categoria": "Diseñador",
     "tipo": "Tester",
-    "precio": 40000,
+    "precio": 36000,
     "imagen": "/perfumes/testers/femenino/versace-bright-crystal-tester.jpg",
     "descripcion": "Floral frutal fresca con granada y peonía. Luminosa, delicada y muy femenina."
   },
@@ -1029,7 +1029,7 @@
     "genero": "Masculino",
     "categoria": "Diseñador",
     "tipo": "Tester",
-    "precio": 50000,
+    "precio": 46000,
     "imagen": "/perfumes/testers/masculino/emporio-armani-stronger-with-you-intensely-tester.jpg",
     "descripcion": "Dulce, cálida y especiada con castaña. Más intensa que la original."
   },
@@ -1051,7 +1051,7 @@
     "genero": "Masculino",
     "categoria": "Diseñador",
     "tipo": "Tester",
-    "precio": 57000,
+    "precio": 52000,
     "imagen": "/perfumes/testers/masculino/emporio-armani-stronger-with-you-parfum-tester.jpg",
     "descripcion": "Concentrada y profunda, dulce y especiada. Intensa para la noche."
   },
@@ -3945,10 +3945,9 @@
     "genero": "Masculino",
     "categoria": "Diseñador",
     "tipo": "Tester",
-    "precio": null,
-    "imagen": null,
-    "descripcion": "Aromática y amaderada con carácter oscuro. Elegante y misteriosa.",
-    "activo": false
+    "precio": 58000,
+    "imagen": "/perfumes/testers/masculino/valentino-uomo-born-in-roma-purple-melancholia-tester.jpg",
+    "descripcion": "Aromática y amaderada con carácter oscuro. Elegante y misteriosa."
   },
   {
     "id": 359,
@@ -4318,10 +4317,9 @@
     "genero": "Femenino",
     "categoria": "Diseñador",
     "tipo": "Tester",
-    "precio": null,
-    "imagen": null,
-    "descripcion": "Floral frutal luminosa y cálida. Femenina, alegre y llena de energía.",
-    "activo": false
+    "precio": 53000,
+    "imagen": "/perfumes/testers/femenino/valentino-donna-born-in-roma-coral-fantasy-tester.jpg",
+    "descripcion": "Floral frutal luminosa y cálida. Femenina, alegre y llena de energía."
   },
   {
     "id": 390,
@@ -9520,7 +9518,7 @@
     "genero": "Femenino",
     "categoria": "Diseñador",
     "tipo": "Tester",
-    "precio": 50000,
+    "precio": 52000,
     "imagen": "/perfumes/testers/femenino/giorgio-armani-si-intense-tester.jpg",
     "descripcion": "Tester original de Giorgio Armani Sì Intense."
   },
@@ -10271,5 +10269,387 @@
     "precio": 45500,
     "imagen": "/perfumes/testers/femenino/givenchy-linterdit-tester.jpg",
     "descripcion": "Tester original de Givenchy L'Interdit Eau de Parfum."
+  },
+  {
+    "id": 868,
+    "nombre": "Set Ocean Noir",
+    "marca": "Michael Malul",
+    "genero": "Unisex",
+    "categoria": "Nicho",
+    "tipo": "Set",
+    "precio": 43000,
+    "imagen": "/perfumes/sets/michael-malul-set-ocean-noir.jpg",
+    "descripcion": "Fresco y marino, con mar, coco negro y maderas. Edición limitada con perfume de 100 ml y 3 viajeros de 10 ml.",
+    "contenido": [
+      "Perfume 100 ml",
+      "3 viajeros de 10 ml"
+    ]
+  },
+  {
+    "id": 869,
+    "nombre": "Le Beau Paradise Garden",
+    "marca": "Jean Paul Gaultier",
+    "genero": "Masculino",
+    "categoria": "Diseñador",
+    "tipo": "Sellado",
+    "precio": 58000,
+    "imagen": "/perfumes/masculino/disenador/jean-paul-gaultier-le-beau-paradise-garden.jpg",
+    "descripcion": "Edición Paradise Garden de Le Beau, en su estuche verde ilustrado. Tropical, cálida y llamativa.",
+    "ml": 125
+  },
+  {
+    "id": 870,
+    "nombre": "1 Million Black",
+    "marca": "Paco Rabanne",
+    "genero": "Masculino",
+    "categoria": "Diseñador",
+    "tipo": "Sellado",
+    "precio": 63500,
+    "imagen": "/perfumes/masculino/disenador/paco-rabanne-1-million-black.jpg",
+    "descripcion": "Intensa y elegante, con el sello dorado de 1 Million. Para la noche y ocasiones especiales."
+  },
+  {
+    "id": 871,
+    "nombre": "Hayba Majesty",
+    "marca": "Le Falconé",
+    "genero": "Unisex",
+    "categoria": "Árabe",
+    "tipo": "Sellado",
+    "precio": 25000,
+    "imagen": "/perfumes/unisex/arabes/le-falcone-hayba-majesty.jpg",
+    "descripcion": "Lujo y confianza en una fragancia árabe elegante, de presencia fuerte y estela marcada."
+  },
+  {
+    "id": 872,
+    "nombre": "Muharib Alpha",
+    "marca": "Le Falconé",
+    "genero": "Masculino",
+    "categoria": "Árabe",
+    "tipo": "Sellado",
+    "precio": 25000,
+    "imagen": "/perfumes/masculino/arabes/le-falcone-muharib-alpha.jpg",
+    "descripcion": "Extrait de parfum de 85 ml: intenso y con carácter de guerrero. Para quien quiere dejar huella.",
+    "ml": 85
+  },
+  {
+    "id": 873,
+    "nombre": "Mirsaal Valentine",
+    "marca": "Le Falconé",
+    "genero": "Unisex",
+    "categoria": "Árabe",
+    "tipo": "Sellado",
+    "precio": 25000,
+    "imagen": "/perfumes/unisex/arabes/le-falcone-mirsaal-valentine.jpg",
+    "descripcion": "Como una carta de amor: romántica, cálida y elegante. Ideal para regalar."
+  },
+  {
+    "id": 874,
+    "nombre": "Blanche",
+    "marca": "Hawas",
+    "genero": "Unisex",
+    "categoria": "Árabe",
+    "tipo": "Sellado",
+    "precio": 35000,
+    "imagen": "/perfumes/unisex/arabes/hawas-blanche.jpg",
+    "descripcion": "De la línea Hawas in Classic de Rasasi, en su caja plateada. Fragancia árabe de 100 ml."
+  },
+  {
+    "id": 875,
+    "nombre": "Crystelle",
+    "marca": "Hawas",
+    "genero": "Unisex",
+    "categoria": "Árabe",
+    "tipo": "Sellado",
+    "precio": 35000,
+    "imagen": "/perfumes/unisex/arabes/hawas-crystelle.jpg",
+    "descripcion": "De la línea Hawas in Classic de Rasasi, en su caja plateada. Fragancia árabe de 100 ml."
+  },
+  {
+    "id": 876,
+    "nombre": "For Her Dreams",
+    "marca": "Hawas",
+    "genero": "Femenino",
+    "categoria": "Árabe",
+    "tipo": "Sellado",
+    "precio": 30000,
+    "imagen": "/perfumes/femenino/arabes/hawas-for-her-dreams.jpg",
+    "descripcion": "Hawas For Her en su edición Dreams, en caja rosada. Fragancia árabe femenina de 100 ml."
+  },
+  {
+    "id": 877,
+    "nombre": "Sedley",
+    "marca": "Parfums de Marly",
+    "genero": "Masculino",
+    "categoria": "Nicho",
+    "tipo": "Sellado",
+    "precio": 120000,
+    "imagen": "/perfumes/unisex/nicho/parfums-de-marly-sedley.jpg",
+    "descripcion": "Fresca y aromática, luminosa y elegante. Ideal para el día.",
+    "ml": 125
+  },
+  {
+    "id": 878,
+    "nombre": "Acqua di Giò Profondo Eau de Parfum",
+    "marca": "Giorgio Armani",
+    "genero": "Masculino",
+    "categoria": "Diseñador",
+    "tipo": "Sellado",
+    "precio": 66000,
+    "imagen": "/perfumes/masculino/disenador/giorgio-armani-acqua-di-gio-profondo-eau-de-parfum.jpg",
+    "descripcion": "Profondo en eau de parfum: marino, aromático y de gran duración. Presentación recargable de 200 ml.",
+    "ml": 200
+  },
+  {
+    "id": 879,
+    "nombre": "Uomo Born in Roma Yellow Dream",
+    "marca": "Valentino",
+    "genero": "Masculino",
+    "categoria": "Diseñador",
+    "tipo": "Sellado",
+    "precio": 52000,
+    "imagen": "/perfumes/masculino/disenador/valentino-uomo-born-in-roma-yellow-dream.jpg",
+    "descripcion": "Cítrica, fresca y luminosa, con el frasco de tachuelas de Valentino. Juvenil y elegante."
+  },
+  {
+    "id": 880,
+    "nombre": "Valaya",
+    "marca": "Parfums de Marly",
+    "genero": "Femenino",
+    "categoria": "Nicho",
+    "tipo": "Tester",
+    "precio": 101000,
+    "imagen": "/perfumes/testers/femenino/parfums-de-marly-valaya-tester.jpg",
+    "descripcion": "Tester original de Parfums de Marly Valaya, floral almizclada, limpia y elegante.",
+    "ml": 75
+  },
+  {
+    "id": 881,
+    "nombre": "Set La Bomba con loción",
+    "marca": "Carolina Herrera",
+    "genero": "Femenino",
+    "categoria": "Diseñador",
+    "tipo": "Set",
+    "precio": 64000,
+    "imagen": "/perfumes/sets/carolina-herrera-set-la-bomba-con-locion.jpg",
+    "descripcion": "La Bomba en estuche de regalo rojo, con loción corporal. Frutal, floral y dulce.",
+    "contenido": [
+      "Perfume",
+      "Loción corporal"
+    ],
+    "ficha": "Carolina Herrera|La Bomba"
+  },
+  {
+    "id": 882,
+    "nombre": "Set Good Girl Blush con loción",
+    "marca": "Carolina Herrera",
+    "genero": "Femenino",
+    "categoria": "Diseñador",
+    "tipo": "Set",
+    "precio": 66000,
+    "imagen": "/perfumes/sets/carolina-herrera-set-good-girl-blush-con-locion.jpg",
+    "descripcion": "Good Girl Blush en estuche de regalo rojo, con loción corporal. Dulce, floral y femenina.",
+    "contenido": [
+      "Perfume",
+      "Loción corporal"
+    ],
+    "ficha": "Carolina Herrera|Good Girl Blush"
+  },
+  {
+    "id": 883,
+    "nombre": "Habdan",
+    "marca": "Parfums de Marly",
+    "genero": "Masculino",
+    "categoria": "Nicho",
+    "tipo": "Tester",
+    "precio": 98000,
+    "imagen": "/perfumes/testers/masculino/parfums-de-marly-habdan-tester.jpg",
+    "descripcion": "Tester original de Parfums de Marly Habdan."
+  },
+  {
+    "id": 884,
+    "nombre": "Pure Blue",
+    "marca": "Nautica",
+    "genero": "Masculino",
+    "categoria": "Diseñador",
+    "tipo": "Tester",
+    "precio": 12500,
+    "imagen": "/perfumes/testers/masculino/nautica-pure-blue-tester.jpg",
+    "descripcion": "Tester original de Nautica Pure Blue.",
+    "ml": 100
+  },
+  {
+    "id": 885,
+    "nombre": "Gold Fresh Couture",
+    "marca": "Moschino",
+    "genero": "Femenino",
+    "categoria": "Diseñador",
+    "tipo": "Tester",
+    "precio": 25000,
+    "imagen": "/perfumes/testers/femenino/moschino-gold-fresh-couture-tester.jpg",
+    "descripcion": "Tester original de Moschino Gold Fresh Couture.",
+    "ml": 100
+  },
+  {
+    "id": 886,
+    "nombre": "Toy 2 Gummy",
+    "marca": "Moschino",
+    "genero": "Femenino",
+    "categoria": "Diseñador",
+    "tipo": "Tester",
+    "precio": 36000,
+    "imagen": "/perfumes/testers/femenino/moschino-toy-2-gummy-tester.jpg",
+    "descripcion": "Tester original de Moschino Toy 2 Gummy.",
+    "ml": 100
+  },
+  {
+    "id": 887,
+    "nombre": "Funny",
+    "marca": "Moschino",
+    "genero": "Femenino",
+    "categoria": "Diseñador",
+    "tipo": "Tester",
+    "precio": 26000,
+    "imagen": "/perfumes/testers/femenino/moschino-funny-tester.jpg",
+    "descripcion": "Tester original de Moschino Funny.",
+    "ml": 100
+  },
+  {
+    "id": 888,
+    "nombre": "Pink Fresh Couture",
+    "marca": "Moschino",
+    "genero": "Femenino",
+    "categoria": "Diseñador",
+    "tipo": "Tester",
+    "precio": 26500,
+    "imagen": "/perfumes/testers/femenino/moschino-pink-fresh-couture-tester.jpg",
+    "descripcion": "Tester original de Moschino Pink Fresh Couture.",
+    "ml": 100
+  },
+  {
+    "id": 889,
+    "nombre": "Cheap and Chic",
+    "marca": "Moschino",
+    "genero": "Femenino",
+    "categoria": "Diseñador",
+    "tipo": "Tester",
+    "precio": 23000,
+    "imagen": "/perfumes/testers/femenino/moschino-cheap-and-chic-tester.jpg",
+    "descripcion": "Tester original de Moschino Cheap and Chic."
+  },
+  {
+    "id": 890,
+    "nombre": "My Way Sunny Vanilla",
+    "marca": "Giorgio Armani",
+    "genero": "Femenino",
+    "categoria": "Diseñador",
+    "tipo": "Tester",
+    "precio": 51000,
+    "imagen": "/perfumes/testers/femenino/giorgio-armani-my-way-sunny-vanilla-tester.jpg",
+    "descripcion": "Tester original de Giorgio Armani My Way Sunny Vanilla.",
+    "ml": 90
+  },
+  {
+    "id": 891,
+    "nombre": "Cloud",
+    "marca": "Ariana Grande",
+    "genero": "Femenino",
+    "categoria": "Diseñador",
+    "tipo": "Tester",
+    "precio": 32000,
+    "imagen": "/perfumes/testers/femenino/ariana-grande-cloud-tester.jpg",
+    "descripcion": "Tester original de Ariana Grande Cloud.",
+    "ml": 100
+  },
+  {
+    "id": 892,
+    "nombre": "Lucky",
+    "marca": "Dior",
+    "genero": "Unisex",
+    "categoria": "Diseñador",
+    "tipo": "Tester",
+    "precio": 124000,
+    "imagen": "/perfumes/testers/unisex/dior-lucky-tester.jpg",
+    "descripcion": "Tester original de Dior Lucky."
+  },
+  {
+    "id": 893,
+    "nombre": "L'Eau d'Issey Pour Homme",
+    "marca": "Issey Miyake",
+    "genero": "Masculino",
+    "categoria": "Diseñador",
+    "tipo": "Tester",
+    "precio": 31000,
+    "imagen": "/perfumes/testers/masculino/issey-miyake-leau-dissey-pour-homme-tester.jpg",
+    "descripcion": "Tester original de Issey Miyake L'Eau d'Issey Pour Homme.",
+    "ml": 125
+  },
+  {
+    "id": 894,
+    "nombre": "Amore Caffe",
+    "marca": "Mancera",
+    "genero": "Unisex",
+    "categoria": "Nicho",
+    "tipo": "Tester",
+    "precio": 52000,
+    "imagen": "/perfumes/testers/unisex/mancera-amore-caffe-tester.jpg",
+    "descripcion": "Tester original de Mancera Amore Caffe."
+  },
+  {
+    "id": 895,
+    "nombre": "Supremacy Collectors Edition",
+    "marca": "Afnan",
+    "genero": "Masculino",
+    "categoria": "Árabe",
+    "tipo": "Tester",
+    "precio": 35000,
+    "imagen": "/perfumes/testers/masculino/afnan-supremacy-collectors-edition-tester.jpg",
+    "descripcion": "Tester original de Afnan Supremacy Collectors Edition."
+  },
+  {
+    "id": 896,
+    "nombre": "Green Irish Tweed",
+    "marca": "Creed",
+    "genero": "Masculino",
+    "categoria": "Nicho",
+    "tipo": "Tester",
+    "precio": 103000,
+    "imagen": "/perfumes/testers/masculino/creed-green-irish-tweed-tester.jpg",
+    "descripcion": "Tester original de Creed Green Irish Tweed."
+  },
+  {
+    "id": 897,
+    "nombre": "Funny",
+    "marca": "Moschino",
+    "genero": "Femenino",
+    "categoria": "Diseñador",
+    "tipo": "Sellado",
+    "precio": 26000,
+    "imagen": "/perfumes/femenino/disenador/moschino-funny.jpg",
+    "descripcion": "Eau de toilette Moschino Funny, con su moño rojo y tapa en forma de corazón.",
+    "ml": 100
+  },
+  {
+    "id": 898,
+    "nombre": "Private Dulce",
+    "marca": "Hawas",
+    "genero": "Unisex",
+    "categoria": "Árabe",
+    "tipo": "Sellado",
+    "precio": 40000,
+    "imagen": "/perfumes/unisex/arabes/hawas-private-dulce.jpg",
+    "descripcion": "Extrait de parfum de la línea Hawas Private, en su caja de piel de serpiente. Fragancia árabe de 100 ml.",
+    "ml": 100
+  },
+  {
+    "id": 899,
+    "nombre": "Private Luceo",
+    "marca": "Hawas",
+    "genero": "Unisex",
+    "categoria": "Árabe",
+    "tipo": "Sellado",
+    "precio": 40000,
+    "imagen": "/perfumes/unisex/arabes/hawas-private-luceo.jpg",
+    "descripcion": "Extrait de parfum de la línea Hawas Private, en su caja de piel de serpiente. Fragancia árabe de 100 ml.",
+    "ml": 100
   }
 ]
