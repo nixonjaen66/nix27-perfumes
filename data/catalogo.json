@@ -1315,7 +1315,7 @@
     "genero": "Masculino",
     "categoria": "Nicho",
     "tipo": "Tester",
-    "precio": 90500,
+    "precio": 78000,
     "imagen": "/perfumes/testers/masculino/lorenzo-pazzaglia-summer-hammer-tester.jpg",
     "descripcion": "Extracto de nicho veraniego, fresco y frutal con aire tropical."
   },
@@ -1403,7 +1403,7 @@
     "genero": "Masculino",
     "categoria": "Diseñador",
     "tipo": "Tester",
-    "precio": 57500,
+    "precio": 54000,
     "imagen": "/perfumes/testers/masculino/paco-rabanne-1-million-lucky-tester.jpg",
     "descripcion": "Fresca y amaderada con toque dulce de avellana. Moderna y llamativa."
   },
@@ -2471,7 +2471,7 @@
     "genero": "Masculino",
     "categoria": "Diseñador",
     "tipo": "Sellado",
-    "precio": 38000,
+    "precio": 34000,
     "imagen": "/perfumes/masculino/disenador/lacoste-l-12-12-blanc.jpg",
     "descripcion": "Fresca y limpia, cítrica y ligeramente verde. Deportiva y versátil."
   },
@@ -4221,10 +4221,10 @@
     "genero": "Masculino",
     "categoria": "Diseñador",
     "tipo": "Sellado",
-    "precio": null,
-    "imagen": null,
+    "precio": 59000,
+    "imagen": "/perfumes/masculino/disenador/jean-paul-gaultier-le-male-le-parfum.jpg",
     "descripcion": "Lavanda, cardamomo y vainilla en versión concentrada. Cálida y sensual.",
-    "activo": false
+    "ml": 125
   },
   {
     "id": 382,
@@ -4281,10 +4281,10 @@
     "genero": "Masculino",
     "categoria": "Diseñador",
     "tipo": "Sellado",
-    "precio": null,
-    "imagen": null,
+    "precio": 43500,
+    "imagen": "/perfumes/masculino/disenador/versace-eros-flame.jpg",
     "descripcion": "Cálida y especiada con cítricos. Intensa, seductora y masculina.",
-    "activo": false
+    "ml": 100
   },
   {
     "id": 387,
@@ -12721,5 +12721,662 @@
     "imagen": "/perfumes/testers/masculino/parfums-de-marly-greenley-tester.jpg",
     "descripcion": "Eau de parfum Parfums de Marly Greenley de 125 ml, tester.",
     "ml": 125
+  },
+  {
+    "id": 1056,
+    "nombre": "Atrapadreams",
+    "marca": "Stallion 53",
+    "genero": "Femenino",
+    "categoria": "Árabe",
+    "tipo": "Sellado",
+    "precio": 20000,
+    "imagen": "/perfumes/femenino/arabes/stallion-53-atrapadreams.jpg",
+    "descripcion": "Extrait de parfum Stallion 53 Atrapadreams, presentación de 100 + 20 ml.",
+    "ml": 100
+  },
+  {
+    "id": 1057,
+    "nombre": "Ice Freeze",
+    "marca": "Hawas",
+    "genero": "Masculino",
+    "categoria": "Árabe",
+    "tipo": "Sellado",
+    "precio": 35000,
+    "imagen": "/perfumes/masculino/arabes/hawas-ice-freeze.jpg",
+    "descripcion": "Eau de parfum Hawas Ice Freeze de 100 ml.",
+    "ml": 100
+  },
+  {
+    "id": 1058,
+    "nombre": "Amber Oud Aqua Dubai",
+    "marca": "Al Haramain",
+    "genero": "Masculino",
+    "categoria": "Árabe",
+    "tipo": "Tester",
+    "precio": 31000,
+    "imagen": "/perfumes/testers/masculino/al-haramain-amber-oud-aqua-dubai-tester.jpg",
+    "descripcion": "Extrait de parfum Al Haramain Amber Oud Aqua Dubai de 100 ml, tester.",
+    "ml": 100
+  },
+  {
+    "id": 1059,
+    "nombre": "Jungle Vibe",
+    "marca": "Rayhaan",
+    "genero": "Masculino",
+    "categoria": "Árabe",
+    "tipo": "Sellado",
+    "precio": 26500,
+    "imagen": "/perfumes/masculino/arabes/rayhaan-jungle-vibe.jpg",
+    "descripcion": "Eau de parfum Rayhaan Jungle Vibe de 100 ml.",
+    "ml": 100
+  },
+  {
+    "id": 1060,
+    "nombre": "Halloween Man",
+    "marca": "Jesús del Pozo",
+    "genero": "Masculino",
+    "categoria": "Diseñador",
+    "tipo": "Sellado",
+    "precio": 27000,
+    "imagen": "/perfumes/masculino/disenador/jesus-del-pozo-halloween-man.jpg",
+    "descripcion": "Eau de toilette Halloween Man de 125 ml.",
+    "ml": 125
+  },
+  {
+    "id": 1061,
+    "nombre": "Fantasy",
+    "marca": "Britney Spears",
+    "genero": "Femenino",
+    "categoria": "Diseñador",
+    "tipo": "Sellado",
+    "precio": 25000,
+    "imagen": "/perfumes/femenino/disenador/britney-spears-fantasy.jpg",
+    "descripcion": "Eau de parfum Britney Spears Fantasy de 100 ml.",
+    "ml": 100
+  },
+  {
+    "id": 1062,
+    "nombre": "Fahrenheit",
+    "marca": "Dior",
+    "genero": "Masculino",
+    "categoria": "Diseñador",
+    "tipo": "Sellado",
+    "precio": 64000,
+    "imagen": "/perfumes/masculino/disenador/dior-fahrenheit.jpg",
+    "descripcion": "Eau de toilette Dior Fahrenheit de 100 ml.",
+    "ml": 100
+  },
+  {
+    "id": 1063,
+    "nombre": "Homme Intense",
+    "marca": "Dior",
+    "genero": "Masculino",
+    "categoria": "Diseñador",
+    "tipo": "Sellado",
+    "precio": 73500,
+    "imagen": "/perfumes/masculino/disenador/dior-homme-intense.jpg",
+    "descripcion": "Eau de parfum Dior Homme Intense de 100 ml.",
+    "ml": 100
+  },
+  {
+    "id": 1064,
+    "nombre": "Halloween Blue Drop",
+    "marca": "Jesús del Pozo",
+    "genero": "Femenino",
+    "categoria": "Diseñador",
+    "tipo": "Tester",
+    "precio": 16000,
+    "imagen": "/perfumes/testers/femenino/jesus-del-pozo-halloween-blue-drop-tester.jpg",
+    "descripcion": "Eau de toilette Halloween Blue Drop de 100 ml, tester.",
+    "ml": 100
+  },
+  {
+    "id": 1065,
+    "nombre": "Set Good Girl (3 piezas)",
+    "marca": "Carolina Herrera",
+    "genero": "Femenino",
+    "categoria": "Diseñador",
+    "tipo": "Set",
+    "precio": 73000,
+    "imagen": "/perfumes/sets/carolina-herrera-set-good-girl-3-piezas.jpg",
+    "descripcion": "Set de regalo Carolina Herrera Good Girl con perfume, miniatura y aplicador de viaje.",
+    "contenido": [
+      "Perfume",
+      "Miniatura",
+      "Aplicador de viaje"
+    ]
+  },
+  {
+    "id": 1066,
+    "nombre": "Saffron + Sugar",
+    "marca": "Michael Malul",
+    "genero": "Femenino",
+    "categoria": "Árabe",
+    "tipo": "Sellado",
+    "precio": 36000,
+    "imagen": "/perfumes/femenino/arabes/michael-malul-saffron-sugar.jpg",
+    "descripcion": "Eau de parfum Michael Malul Saffron + Sugar de 100 ml.",
+    "ml": 100
+  },
+  {
+    "id": 1067,
+    "nombre": "Eclaire",
+    "marca": "Lattafa",
+    "genero": "Femenino",
+    "categoria": "Árabe",
+    "tipo": "Sellado",
+    "precio": 29000,
+    "imagen": "/perfumes/femenino/arabes/lattafa-eclaire.jpg",
+    "descripcion": "Eau de parfum Lattafa Eclaire de 100 ml.",
+    "ml": 100
+  },
+  {
+    "id": 1068,
+    "nombre": "Set Ishq Al Shuyukh Silver (3 piezas)",
+    "marca": "Lattafa",
+    "genero": "Masculino",
+    "categoria": "Árabe",
+    "tipo": "Set",
+    "precio": 27000,
+    "imagen": "/perfumes/sets/lattafa-set-ishq-al-shuyukh-silver-3-piezas.jpg",
+    "descripcion": "Gift set Lattafa Pride Ishq Al Shuyukh Silver con perfume, miniatura de 20 ml y desodorante en spray de 200 ml.",
+    "contenido": [
+      "Perfume",
+      "Miniatura 20 ml",
+      "Desodorante en spray 200 ml"
+    ]
+  },
+  {
+    "id": 1069,
+    "nombre": "Vendetta Donna",
+    "marca": "Valentino",
+    "genero": "Femenino",
+    "categoria": "Diseñador",
+    "tipo": "Sellado",
+    "precio": 75500,
+    "imagen": "/perfumes/femenino/disenador/valentino-vendetta-donna.jpg",
+    "descripcion": "Eau de parfum Valentino Vendetta Donna de 90 ml.",
+    "ml": 90
+  },
+  {
+    "id": 1070,
+    "nombre": "My Happy Peony Picnic",
+    "marca": "Clinique",
+    "genero": "Femenino",
+    "categoria": "Diseñador",
+    "tipo": "Sellado",
+    "precio": 38000,
+    "imagen": "/perfumes/femenino/disenador/clinique-my-happy-peony-picnic.jpg",
+    "descripcion": "Eau de parfum Clinique My Happy Peony Picnic de 100 ml.",
+    "ml": 100
+  },
+  {
+    "id": 1071,
+    "nombre": "Baccarat Rouge 540 Extrait de Parfum",
+    "marca": "Maison Francis Kurkdjian",
+    "genero": "Unisex",
+    "categoria": "Nicho",
+    "tipo": "Tester",
+    "precio": 220000,
+    "imagen": "/perfumes/testers/unisex/maison-francis-kurkdjian-baccarat-rouge-540-extrait-tester.jpg",
+    "descripcion": "Extrait de parfum Maison Francis Kurkdjian Baccarat Rouge 540, tester."
+  },
+  {
+    "id": 1072,
+    "nombre": "Odyssey Bahamas",
+    "marca": "Armaf",
+    "genero": "Unisex",
+    "categoria": "Árabe",
+    "tipo": "Sellado",
+    "precio": 22000,
+    "imagen": "/perfumes/unisex/arabes/armaf-odyssey-bahamas.jpg",
+    "descripcion": "Eau de parfum Armaf Odyssey Bahamas, Tropical Collection."
+  },
+  {
+    "id": 1073,
+    "nombre": "Seasons Drift",
+    "marca": "Riiffs",
+    "genero": "Unisex",
+    "categoria": "Árabe",
+    "tipo": "Sellado",
+    "precio": 25500,
+    "imagen": "/perfumes/unisex/arabes/riiffs-seasons-drift.jpg",
+    "descripcion": "Eau de parfum Riiffs Seasons Drift de 100 ml.",
+    "ml": 100
+  },
+  {
+    "id": 1074,
+    "nombre": "Seasons Rise",
+    "marca": "Riiffs",
+    "genero": "Unisex",
+    "categoria": "Árabe",
+    "tipo": "Sellado",
+    "precio": 25500,
+    "imagen": "/perfumes/unisex/arabes/riiffs-seasons-rise.jpg",
+    "descripcion": "Eau de parfum Riiffs Seasons Rise de 100 ml.",
+    "ml": 100
+  },
+  {
+    "id": 1075,
+    "nombre": "Forever Sailing",
+    "marca": "Moschino",
+    "genero": "Masculino",
+    "categoria": "Diseñador",
+    "tipo": "Sellado",
+    "precio": 28500,
+    "imagen": "/perfumes/masculino/disenador/moschino-forever-sailing.jpg",
+    "descripcion": "Eau de toilette Moschino Forever Sailing For Men de 100 ml.",
+    "ml": 100
+  },
+  {
+    "id": 1076,
+    "nombre": "Choco Cult",
+    "marca": "Ministry of Gourmand",
+    "genero": "Unisex",
+    "categoria": "Árabe",
+    "tipo": "Sellado",
+    "precio": 25000,
+    "imagen": "/perfumes/unisex/arabes/ministry-of-gourmand-choco-cult.jpg",
+    "descripcion": "Eau de parfum Ministry of Gourmand Choco Cult."
+  },
+  {
+    "id": 1077,
+    "nombre": "Game of Spades Royale",
+    "marca": "Jeroboam",
+    "genero": "Masculino",
+    "categoria": "Diseñador",
+    "tipo": "Sellado",
+    "precio": 52000,
+    "imagen": "/perfumes/masculino/disenador/jeroboam-game-of-spades-royale.jpg",
+    "descripcion": "Parfum Jeroboam Game of Spades Royale."
+  },
+  {
+    "id": 1078,
+    "nombre": "Set Miniaturas Dolce & Gabbana (5 piezas)",
+    "marca": "Dolce & Gabbana",
+    "genero": "Femenino",
+    "categoria": "Diseñador",
+    "tipo": "Set",
+    "precio": 37000,
+    "imagen": "/perfumes/sets/dolce-gabbana-set-miniaturas-5-piezas.jpg",
+    "descripcion": "Set de cinco miniaturas Dolce & Gabbana: Light Blue, Devotion, Q, Dolce y The One.",
+    "contenido": [
+      "Light Blue",
+      "Devotion",
+      "Q",
+      "Dolce",
+      "The One"
+    ]
+  },
+  {
+    "id": 1079,
+    "nombre": "Como Moiselle",
+    "marca": "Maison Alhambra",
+    "genero": "Femenino",
+    "categoria": "Árabe",
+    "tipo": "Sellado",
+    "precio": 20000,
+    "imagen": "/perfumes/femenino/arabes/maison-alhambra-como-moiselle.jpg",
+    "descripcion": "Eau de parfum Maison Alhambra Como Moiselle de 100 ml.",
+    "ml": 100
+  },
+  {
+    "id": 1080,
+    "nombre": "Set Club de Nuit Intense Man Travel Pack (4 piezas)",
+    "marca": "Armaf",
+    "genero": "Masculino",
+    "categoria": "Árabe",
+    "tipo": "Set",
+    "precio": 40000,
+    "imagen": "/perfumes/sets/armaf-set-club-de-nuit-intense-man-travel-pack.jpg",
+    "descripcion": "Travel pack Armaf Club de Nuit Intense Man con extrait de parfum, body spray, gel de ducha, recarga de viaje y cosmetiquera.",
+    "contenido": [
+      "Extrait de parfum 70 ml",
+      "Body spray 50 ml",
+      "Gel de ducha 100 ml",
+      "Recarga de viaje",
+      "Cosmetiquera"
+    ]
+  },
+  {
+    "id": 1081,
+    "nombre": "Crystal Noir",
+    "marca": "Versace",
+    "genero": "Femenino",
+    "categoria": "Diseñador",
+    "tipo": "Tester",
+    "precio": 37500,
+    "imagen": "/perfumes/testers/femenino/versace-crystal-noir-tester.jpg",
+    "descripcion": "Eau de toilette Versace Crystal Noir de 90 ml, tester.",
+    "ml": 90
+  },
+  {
+    "id": 1082,
+    "nombre": "Set Boss Bottled Beyond (3 piezas)",
+    "marca": "Hugo Boss",
+    "genero": "Masculino",
+    "categoria": "Diseñador",
+    "tipo": "Set",
+    "precio": 45000,
+    "imagen": "/perfumes/sets/hugo-boss-set-boss-bottled-beyond-3-piezas.jpg",
+    "descripcion": "Set Hugo Boss Boss Bottled Beyond con perfume, gel de ducha de 100 ml y travel spray.",
+    "contenido": [
+      "Perfume",
+      "Gel de ducha 100 ml",
+      "Travel spray"
+    ]
+  },
+  {
+    "id": 1083,
+    "nombre": "World Cup VIP",
+    "marca": "Otras marcas",
+    "genero": "Masculino",
+    "categoria": "Árabe",
+    "tipo": "Sellado",
+    "precio": 30500,
+    "imagen": "/perfumes/masculino/arabes/otras-marcas-world-cup-vip.jpg",
+    "descripcion": "Eau de parfum World Cup VIP de 80 ml.",
+    "ml": 80
+  },
+  {
+    "id": 1084,
+    "nombre": "Gentleman Réserve Privée",
+    "marca": "Givenchy",
+    "genero": "Masculino",
+    "categoria": "Diseñador",
+    "tipo": "Tester",
+    "precio": 45000,
+    "imagen": "/perfumes/testers/masculino/givenchy-gentleman-reserve-privee-tester.jpg",
+    "descripcion": "Eau de parfum Givenchy Gentleman Réserve Privée de 100 ml, tester.",
+    "ml": 100
+  },
+  {
+    "id": 1085,
+    "nombre": "Daisy Love",
+    "marca": "Marc Jacobs",
+    "genero": "Femenino",
+    "categoria": "Diseñador",
+    "tipo": "Sellado",
+    "precio": 48500,
+    "imagen": "/perfumes/femenino/disenador/marc-jacobs-daisy-love.jpg",
+    "descripcion": "Eau de toilette Marc Jacobs Daisy Love de 100 ml.",
+    "ml": 100
+  },
+  {
+    "id": 1086,
+    "nombre": "Homme Eau de Toilette Intense",
+    "marca": "Kenzo",
+    "genero": "Masculino",
+    "categoria": "Diseñador",
+    "tipo": "Sellado",
+    "precio": 42000,
+    "imagen": "/perfumes/masculino/disenador/kenzo-homme-eau-de-toilette-intense.jpg",
+    "descripcion": "Eau de toilette intense Kenzo Homme de 110 ml.",
+    "ml": 110
+  },
+  {
+    "id": 1087,
+    "nombre": "Angel Nova",
+    "marca": "Mugler",
+    "genero": "Femenino",
+    "categoria": "Diseñador",
+    "tipo": "Tester",
+    "precio": 46500,
+    "imagen": "/perfumes/testers/femenino/mugler-angel-nova-tester.jpg",
+    "descripcion": "Eau de parfum fruitée Mugler Angel Nova de 100 ml, tester.",
+    "ml": 100
+  },
+  {
+    "id": 1088,
+    "nombre": "Set Noble Blush (2 piezas)",
+    "marca": "Lattafa",
+    "genero": "Femenino",
+    "categoria": "Árabe",
+    "tipo": "Set",
+    "precio": 28000,
+    "imagen": "/perfumes/sets/lattafa-set-badee-al-oud-noble-blush-2-piezas.jpg",
+    "descripcion": "Set Lattafa Bade'e Al Oud Noble Blush con perfume y bruma para cabello y cuerpo.",
+    "contenido": [
+      "Perfume",
+      "Bruma para cabello y cuerpo"
+    ]
+  },
+  {
+    "id": 1089,
+    "nombre": "Set 9PM Rebel (3 piezas)",
+    "marca": "Afnan",
+    "genero": "Masculino",
+    "categoria": "Árabe",
+    "tipo": "Set",
+    "precio": 33500,
+    "imagen": "/perfumes/sets/afnan-set-9pm-rebel-3-piezas.jpg",
+    "descripcion": "Set Afnan 9PM Rebel con eau de parfum de 100 ml, gel de ducha de 150 ml y perfume en spray.",
+    "contenido": [
+      "Eau de parfum 100 ml",
+      "Gel de ducha 150 ml",
+      "Perfume en spray"
+    ]
+  },
+  {
+    "id": 1090,
+    "nombre": "Karma",
+    "marca": "Tropikalys",
+    "genero": "Unisex",
+    "categoria": "Árabe",
+    "tipo": "Tester",
+    "precio": 88000,
+    "imagen": "/perfumes/testers/unisex/tropikalys-karma-tester.jpg",
+    "descripcion": "Extrait de parfum Tropikalys Karma, tester."
+  },
+  {
+    "id": 1091,
+    "nombre": "Liam Blue Shine",
+    "marca": "Lattafa",
+    "genero": "Masculino",
+    "categoria": "Árabe",
+    "tipo": "Sellado",
+    "precio": 28500,
+    "imagen": "/perfumes/masculino/arabes/lattafa-liam-blue-shine.jpg",
+    "descripcion": "Eau de parfum Lattafa Liam Blue Shine de 100 ml.",
+    "ml": 100
+  },
+  {
+    "id": 1092,
+    "nombre": "Set 212 Men Heroes",
+    "marca": "Carolina Herrera",
+    "genero": "Masculino",
+    "categoria": "Diseñador",
+    "tipo": "Set",
+    "precio": 52000,
+    "imagen": "/perfumes/sets/carolina-herrera-set-212-men-heroes.jpg",
+    "descripcion": "Set 212 Men Heroes con perfume de 100 ml y spray de viaje de 10 ml.",
+    "contenido": [
+      "Perfume 100 ml",
+      "Spray de viaje 10 ml"
+    ]
+  },
+  {
+    "id": 1093,
+    "nombre": "Set Paradoxe Travel Exclusive",
+    "marca": "Prada",
+    "genero": "Femenino",
+    "categoria": "Diseñador",
+    "tipo": "Set",
+    "precio": 78000,
+    "imagen": "/perfumes/sets/prada-set-paradoxe-travel-exclusive.jpg",
+    "descripcion": "Set Prada Paradoxe Travel Exclusive con eau de parfum de 90 ml y recargable de 10 ml.",
+    "contenido": [
+      "Eau de parfum 90 ml",
+      "Recargable de viaje 10 ml"
+    ]
+  },
+  {
+    "id": 1094,
+    "nombre": "Valero",
+    "marca": "Parfums de Marly",
+    "genero": "Masculino",
+    "categoria": "Nicho",
+    "tipo": "Tester",
+    "precio": 125000,
+    "imagen": "/perfumes/testers/masculino/parfums-de-marly-valero-tester.jpg",
+    "descripcion": "Extrait de parfum Parfums de Marly Valero de 100 ml, tester.",
+    "ml": 100
+  },
+  {
+    "id": 1095,
+    "nombre": "Set Flora Gorgeous Gardenia Travel Exclusive",
+    "marca": "Gucci",
+    "genero": "Femenino",
+    "categoria": "Diseñador",
+    "tipo": "Set",
+    "precio": 63500,
+    "imagen": "/perfumes/sets/gucci-set-flora-gorgeous-gardenia.jpg",
+    "descripcion": "Set Gucci Flora Gorgeous Gardenia con perfume de 100 ml y spray de viaje.",
+    "contenido": [
+      "Perfume 100 ml",
+      "Spray de viaje"
+    ]
+  },
+  {
+    "id": 1096,
+    "nombre": "Set Miniaturas Paco Rabanne",
+    "marca": "Paco Rabanne",
+    "genero": "Femenino",
+    "categoria": "Diseñador",
+    "tipo": "Set",
+    "precio": 38000,
+    "imagen": "/perfumes/sets/paco-rabanne-set-miniaturas.jpg",
+    "descripcion": "Set de 4 miniaturas: Million Gold For Her, Fame, Olympéa y Lady Million.",
+    "contenido": [
+      "Million Gold For Her",
+      "Fame",
+      "Olympéa",
+      "Lady Million"
+    ]
+  },
+  {
+    "id": 1097,
+    "nombre": "Set 1 Million Travel Exclusive",
+    "marca": "Paco Rabanne",
+    "genero": "Masculino",
+    "categoria": "Diseñador",
+    "tipo": "Set",
+    "precio": 53500,
+    "imagen": "/perfumes/sets/paco-rabanne-set-1-million-travel-exclusive.jpg",
+    "descripcion": "Set 1 Million Travel Exclusive con EDT de 100 ml, spray de viaje de 10 ml y desodorante en barra de 75 ml.",
+    "contenido": [
+      "EDT 100 ml",
+      "Spray de viaje 10 ml",
+      "Desodorante en barra 75 ml"
+    ]
+  },
+  {
+    "id": 1098,
+    "nombre": "Set Angel",
+    "marca": "Mugler",
+    "genero": "Femenino",
+    "categoria": "Diseñador",
+    "tipo": "Set",
+    "precio": 57500,
+    "imagen": "/perfumes/sets/mugler-set-angel.jpg",
+    "descripcion": "Set Mugler Angel con eau de parfum, loción corporal de 50 ml y spray de viaje.",
+    "contenido": [
+      "Eau de parfum",
+      "Loción corporal 50 ml",
+      "Spray de viaje"
+    ]
+  },
+  {
+    "id": 1099,
+    "nombre": "Crème de Cuir",
+    "marca": "BDK Parfums",
+    "genero": "Unisex",
+    "categoria": "Nicho",
+    "tipo": "Tester",
+    "precio": 95000,
+    "imagen": "/perfumes/testers/unisex/bdk-creme-de-cuir-tester.jpg",
+    "descripcion": "Eau de parfum BDK Parfums Crème de Cuir de 100 ml, tester.",
+    "ml": 100
+  },
+  {
+    "id": 1100,
+    "nombre": "Ambre Latte",
+    "marca": "Essential Parfums",
+    "genero": "Unisex",
+    "categoria": "Nicho",
+    "tipo": "Tester",
+    "precio": 67500,
+    "imagen": "/perfumes/testers/unisex/essential-parfums-ambre-latte-tester.jpg",
+    "descripcion": "Tester original de Essential Parfums Ambre Latte."
+  },
+  {
+    "id": 1101,
+    "nombre": "Bois Impérial",
+    "marca": "Essential Parfums",
+    "genero": "Unisex",
+    "categoria": "Nicho",
+    "tipo": "Tester",
+    "precio": 67500,
+    "imagen": "/perfumes/testers/unisex/essential-parfums-bois-imperial-tester.jpg",
+    "descripcion": "Tester original de Essential Parfums Bois Impérial."
+  },
+  {
+    "id": 1102,
+    "nombre": "Set Gentleman Society",
+    "marca": "Givenchy",
+    "genero": "Masculino",
+    "categoria": "Diseñador",
+    "tipo": "Set",
+    "precio": 52000,
+    "imagen": "/perfumes/sets/givenchy-set-gentleman-society.jpg",
+    "descripcion": "Set Givenchy Gentleman Society con eau de parfum, gel de ducha y spray de viaje.",
+    "contenido": [
+      "Eau de parfum",
+      "Gel de ducha",
+      "Spray de viaje"
+    ]
+  },
+  {
+    "id": 1103,
+    "nombre": "Set Fakhar",
+    "marca": "Lattafa",
+    "genero": "Femenino",
+    "categoria": "Árabe",
+    "tipo": "Set",
+    "precio": 27000,
+    "imagen": "/perfumes/sets/lattafa-set-fakhar.jpg",
+    "descripcion": "Set Fakhar de Lattafa con perfume y spray perfumado de 200 ml.",
+    "contenido": [
+      "Perfume",
+      "Spray perfumado 200 ml"
+    ]
+  },
+  {
+    "id": 1104,
+    "nombre": "Set Luxury Collection Miniaturas",
+    "marca": "Lancôme",
+    "genero": "Femenino",
+    "categoria": "Diseñador",
+    "tipo": "Set",
+    "precio": 37000,
+    "imagen": "/perfumes/sets/lancome-set-luxury-collection-miniaturas.jpg",
+    "descripcion": "Set Luxury Collection de Lancôme con 5 miniaturas."
+  },
+  {
+    "id": 1105,
+    "nombre": "Set Club de Nuit Iconic (4 piezas)",
+    "marca": "Armaf",
+    "genero": "Masculino",
+    "categoria": "Árabe",
+    "tipo": "Set",
+    "precio": 38000,
+    "imagen": "/perfumes/sets/armaf-set-club-de-nuit-iconic.jpg",
+    "descripcion": "Set Club de Nuit Iconic con eau de parfum de 100 ml, spray de viaje, gel de ducha de 100 ml y body spray de 200 ml.",
+    "contenido": [
+      "Eau de parfum 100 ml",
+      "Spray de viaje",
+      "Gel de ducha 100 ml",
+      "Body spray perfumado 200 ml"
+    ]
   }
 ]
