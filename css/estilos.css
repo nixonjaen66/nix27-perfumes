@@ -668,3 +668,24 @@ dialog::backdrop{background:var(--velo)}
 .black .menu .menu__bn{background:#000;color:var(--oro-claro);border-radius:999px;padding:6px 14px;font-weight:700}
 .black .precio--oferta{font-weight:800}
 .black .producto__ahorro{display:none}
+
+
+/* ===== Decants (5 y 10 ml) ===== */
+.decants{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:18px}
+.decant{background:var(--superficie);border:1px solid var(--linea);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.decant__vitrina{background:#F6F3EF;display:flex;align-items:center;justify-content:center;gap:10px;padding:18px 14px;height:310px}
+.decant__perfume{width:46%;height:230px;object-fit:cover;border-radius:12px;background:#fff;box-shadow:0 6px 18px rgba(0,0,0,.12)}
+.decant__flecha{width:34px;height:20px;flex:none;color:#7a746d}
+.decant__frasco{position:relative;flex:none;color:#111}
+.decant__frasco img{display:block;height:100%;width:auto;animation:decantEntra .35s ease}
+.decant__etiqueta{position:absolute;display:flex;align-items:center;justify-content:center;writing-mode:vertical-rl;transform:rotate(180deg);font-family:var(--cuerpo,inherit);font-weight:500;line-height:1;text-align:center;overflow:hidden;white-space:nowrap}
+@keyframes decantEntra{from{opacity:.2;transform:scale(.94)}to{opacity:1;transform:none}}
+.decant__info{padding:14px 16px 16px;display:grid;gap:10px}
+.decant__marca{font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;color:var(--suave)}
+.decant__nombre{font-family:var(--display);font-size:1.35rem;line-height:1.15}
+.decant__tam{display:flex;gap:8px}
+.decant__tam button{flex:1;background:var(--superficie);border:1.5px solid var(--linea);border-radius:999px;padding:8px 0;font-weight:600;font-size:.92rem;color:var(--azul)}
+.decant__tam button[aria-pressed="true"]{background:var(--primario);border-color:var(--primario);color:var(--sobre-primario)}
+.decant__pie{display:flex;align-items:center;justify-content:space-between;gap:10px}
+@media (prefers-reduced-motion:reduce){.decant__frasco img{animation:none}}
+.decant__perfume--entero{object-fit:contain;padding:6px}

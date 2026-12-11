@@ -459,7 +459,7 @@
       var t = $(id);
       if (t && t.scrollIntoView) t.scrollIntoView({ behavior: 'smooth', block: 'start' });
     }
-    function enlacePerfume(p) { return 'perfume.html?p=' + encodeURIComponent(p._slug); }
+    function enlacePerfume(p) { if (p._decant) return 'index.html#decants'; return 'perfume.html?p=' + encodeURIComponent(p._slug); }
     function enlaceCatalogo(atajo) { return 'index.html?f=' + encodeURIComponent(atajo) + '#catalogo'; }
 
     // Mientras una ventana está abierta, la página de atrás no se desplaza
@@ -495,7 +495,8 @@
         json('data/catalogo.json'),
         json('data/fichas.json', {}),
         esInicio ? json('data/resenas.json', []) : Promise.resolve([]),
-        json('data/inspirados.json', {})
+        json('data/inspirados.json', {}),
+        json('data/decants.json', { perfumes: [] })
       ]).then(function (res) {
         inspirados = res[3] && typeof res[3] === 'object' ? res[3] : {};
         fichas = res[1] && typeof res[1] === 'object' ? res[1] : {};
@@ -519,6 +520,7 @@
             (o._alternativas = o._alternativas || []).push(p);
           });
         });
+        prepararDecants(res[4]);
         limpiarPedidoInvalido();
         favoritos = favoritos.filter(function (id) { return porId[id]; });
         pintarFavoritos();
@@ -546,7 +548,7 @@
     }
     // Muestra los enlaces de Nuevos y Ofertas solo si hay perfumes marcados
     function marcarSecciones() {
-      var hay = { nuevos: todos.some(function (p) { return esNuevo(p); }), ofertas: todos.some(enOferta), sets: todos.some(esSet), corporal: todos.some(esCorporal), regalos: todos.some(esCombo), alternativas: todos.some(function (p) { return p._inspirado && p.imagen; }) };
+      var hay = { nuevos: todos.some(function (p) { return esNuevo(p); }), ofertas: todos.some(enOferta), sets: todos.some(esSet), corporal: todos.some(esCorporal), regalos: todos.some(esCombo), alternativas: todos.some(function (p) { return p._inspirado && p.imagen; }), decants: decants.length > 0 };
       doc.querySelectorAll('[data-solo]').forEach(function (el) { el.hidden = !hay[el.getAttribute('data-solo')]; });
       if ($('g-especial')) $('g-especial').hidden = !(hay.nuevos || hay.ofertas);
     }
@@ -606,6 +608,7 @@
       pintarCintaFotos('cinta-1');
       pintarCintaFotos('cinta-2');
       pintarFilasEspeciales();
+      pintarDecants();
       pintarCategorias();
       pintarPasos();
       pintarResenas(resenas);
@@ -983,6 +986,68 @@
         '<div class="carril" id="carril-mas">' + lista.map(tarjeta).join('') + '</div></section>';
     }
 
+
+    /* ----- Decants de 5 y 10 ml (data/decants.json) ----- */
+    var decants = [];
+    var DEC_FRASCO = { 5: { w: 64, h: 250, x: 10, y: 104, ancho: 39, alto: 107 }, 10: { w: 67, h: 340, x: 9, y: 127, ancho: 39, alto: 171 } };
+    var DEC_ESCALA = 0.8;
+    function prepararDecants(datos) {
+      decants = [];
+      ((datos && datos.perfumes) || []).forEach(function (d) {
+        var base = d.catalogoId != null ? porId[d.catalogoId] : null;
+        var img = d.imagen || (base && base.imagen);
+        if (!img) return; // sin foto no se muestra
+        base = base || { nombre: d.nombre, marca: d.marca };
+        var item = { id: d.id, nombre: d.nombre || base.nombre, marca: d.marca || base.marca, imagen: img, ajuste: d.ajuste || '', sel: 5, precio: { 5: d.precio5 == null ? null : d.precio5, 10: d.precio10 == null ? null : d.precio10 } };
+        [5, 10].forEach(function (ml) {
+          porId['dec-' + d.id + '-' + ml] = { id: 'dec-' + d.id + '-' + ml, _decant: true, tipo: 'Decant', nombre: 'Decant ' + item.nombre, marca: item.marca, ml: ml, precio: item.precio[ml], imagen: img };
+        });
+        decants.push(item);
+      });
+    }
+    function htmlDecant(d) {
+      var m = d.sel, f = DEC_FRASCO[m], k = DEC_ESCALA;
+      var largo = f.alto * k, tam = Math.max(7, Math.min(15, Math.floor(largo / (d.nombre.length * 0.64))));
+      var pre = d.precio[m] == null ? '<span class="precio precio--consulta">Consultar precio</span>' : '<span class="precio">' + formatoPrecio(d.precio[m], cfg.moneda) + '</span>';
+      return '<article class="decant" data-decant="' + escapar(d.id) + '">' +
+        '<div class="decant__vitrina">' +
+          '<img class="decant__perfume' + (d.ajuste === 'contain' ? ' decant__perfume--entero' : '') + '" src="' + rutaImagen(d, cfg) + '" alt="' + escapar(d.marca + ' ' + d.nombre) + '" loading="lazy" decoding="async">' +
+          '<svg class="decant__flecha" viewBox="0 0 34 20" aria-hidden="true"><path d="M2 3c9 0 18 2 25 11M27 14l-7-1M27 14l-1-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>' +
+          '<div class="decant__frasco" style="width:' + (f.w * k) + 'px;height:' + (f.h * k) + 'px">' +
+            '<img src="assets/decants/frasco-' + m + '.png" alt="Decant de ' + m + ' ml de ' + escapar(d.nombre) + '" width="' + f.w * 4 + '" height="' + f.h * 4 + '">' +
+            '<span class="decant__etiqueta" style="left:' + (f.x * k) + 'px;top:' + (f.y * k) + 'px;width:' + (f.ancho * k) + 'px;height:' + largo + 'px;font-size:' + tam + 'px">' + escapar(d.nombre) + '</span>' +
+          '</div>' +
+        '</div>' +
+        '<div class="decant__info">' +
+          '<div><span class="decant__marca">' + escapar(d.marca) + '</span><h3 class="decant__nombre">' + escapar(d.nombre) + '</h3></div>' +
+          '<div class="decant__tam" role="group" aria-label="Tamaño del decant">' +
+            [5, 10].map(function (ml) { return '<button type="button" data-dec-tam="' + escapar(d.id) + ':' + ml + '" aria-pressed="' + (m === ml) + '">' + ml + ' ml</button>'; }).join('') +
+          '</div>' +
+          '<div class="decant__pie">' + pre + '<button class="btn-agregar" type="button" data-dec-agregar="' + escapar(d.id) + '" aria-label="Agregar decant de ' + m + ' ml de ' + escapar(d.nombre) + ' a mi pedido">Agregar</button></div>' +
+        '</div></article>';
+    }
+    function pintarDecants() {
+      var cont = $('decants-grid');
+      if (!cont) return;
+      $('decants').hidden = !decants.length;
+      cont.innerHTML = decants.map(htmlDecant).join('');
+    }
+    function decantPorId(id) { return decants.filter(function (d) { return d.id === id; })[0]; }
+    function decantElegir(id, ml) {
+      var d = decantPorId(id), el = doc.querySelector('[data-decant="' + id + '"]');
+      if (!d || !el || d.sel === ml) return;
+      d.sel = ml;
+      var tmp = doc.createElement('div'); tmp.innerHTML = htmlDecant(d);
+      el.replaceWith(tmp.firstChild);
+    }
+    function decantAgregar(id) {
+      var d = decantPorId(id);
+      if (!d) return;
+      cambiarCantidad('dec-' + d.id + '-' + d.sel, 1);
+      avisar('Agregado: decant ' + d.sel + ' ml de ' + d.nombre, true);
+      saltarCarrito();
+    }
+
     /* ----- Pedido ----- */
     function cambiarCantidad(id, delta) {
       var q = (carrito[id] || 0) + delta;
@@ -1245,6 +1310,10 @@
       if (resp) { respuestas[PREGUNTAS[paso].k] = resp.getAttribute('data-resp'); paso++; pintarTest(); return; }
       if (el.closest('[data-test-atras]')) { paso = Math.max(0, paso - 1); pintarTest(); return; }
       if (el.closest('[data-test-reiniciar]')) { paso = 0; respuestas = {}; pintarTest(); return; }
+      var dt = el.closest('[data-dec-tam]');
+      if (dt) { var pd = dt.getAttribute('data-dec-tam').split(':'); decantElegir(pd[0], Number(pd[1])); return; }
+      var da = el.closest('[data-dec-agregar]');
+      if (da) { decantAgregar(da.getAttribute('data-dec-agregar')); return; }
       var add = el.closest('[data-agregar]');
       if (add) { agregar(add.getAttribute('data-agregar')); return; }
       var mas = el.closest('[data-mas]'), menos = el.closest('[data-menos]'), quitar = el.closest('[data-quitar]');

@@ -1,0 +1,55 @@
+{
+  "_nota": "Precios en colones por tamaño (5 y 10 ml). Con null sale 'Consultar precio'. La foto sale del perfume del catálogo (catalogoId) o de 'imagen' (ruta dentro de assets). Sin ninguna de las dos, el decant no se muestra. 'ajuste':'contain' muestra la foto completa.",
+  "perfumes": [
+    {
+      "id": "mayar",
+      "nombre": "Mayar",
+      "marca": "Lattafa",
+      "catalogoId": 346,
+      "precio5": 3000,
+      "precio10": 5500,
+      "imagen": "/decants/mayar.jpg",
+      "ajuste": "contain"
+    },
+    {
+      "id": "rome-la-bomba",
+      "nombre": "Rome La Bomba",
+      "marca": "Most Perfumes",
+      "catalogoId": 354,
+      "precio5": 4000,
+      "precio10": 7500,
+      "imagen": "/decants/rome-la-bomba.jpg",
+      "ajuste": "contain"
+    },
+    {
+      "id": "odyssey-mega",
+      "nombre": "Odyssey Mega",
+      "marca": "Armaf",
+      "catalogoId": 271,
+      "precio5": 2500,
+      "precio10": 4500,
+      "imagen": "/decants/odyssey-mega.jpg",
+      "ajuste": "contain"
+    },
+    {
+      "id": "hawas-verde",
+      "nombre": "Hawas Verde",
+      "marca": "Hawas",
+      "catalogoId": null,
+      "precio5": 4500,
+      "precio10": 8500,
+      "imagen": "/decants/hawas-verde.jpg",
+      "ajuste": "contain"
+    },
+    {
+      "id": "crystal-garnate",
+      "nombre": "Crystal Garnate",
+      "marca": "Zakat",
+      "catalogoId": null,
+      "precio5": 3500,
+      "precio10": 6000,
+      "imagen": "/decants/zakat-crystal-garnate.jpg",
+      "ajuste": "contain"
+    }
+  ]
+}
