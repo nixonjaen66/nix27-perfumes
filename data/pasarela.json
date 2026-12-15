@@ -1,0 +1,102 @@
+{
+  "perfumes": [
+    {
+      "catalogoId": 524,
+      "recorte": "acqua-di-gio-pour-homme.webp",
+      "glow": "#a7c7a0",
+      "ing": [
+        "agua",
+        "lima",
+        "bergamota",
+        "romero",
+        "pachuli",
+        "musgo"
+      ],
+      "etq": [
+        "Lima",
+        "Notas marinas",
+        "Romero"
+      ]
+    },
+    {
+      "catalogoId": 316,
+      "recorte": "khamrah-qahwa.webp",
+      "glow": "#d99a2b",
+      "ing": [
+        "canela",
+        "jengibre",
+        "vainilla",
+        "miel"
+      ],
+      "etq": [
+        "Canela",
+        "Jengibre",
+        "Vainilla"
+      ]
+    },
+    {
+      "catalogoId": 174,
+      "recorte": "devotion.webp",
+      "glow": "#e8a07a",
+      "ing": [
+        "azahar",
+        "vainilla",
+        "bergamota"
+      ],
+      "etq": [
+        "Azahar",
+        "Vainilla",
+        "Naranja"
+      ]
+    },
+    {
+      "catalogoId": 249,
+      "recorte": "supremacy.webp",
+      "glow": "#9aa0a8",
+      "ing": [
+        "bergamota",
+        "azahar",
+        "musgo",
+        "lima"
+      ],
+      "etq": [
+        "Bergamota",
+        "Azahar",
+        "Musgo de roble"
+      ]
+    },
+    {
+      "catalogoId": 986,
+      "recorte": "naxos.webp",
+      "glow": "#cfd8c4",
+      "ing": [
+        "miel",
+        "canela",
+        "vainilla",
+        "cedro",
+        "bergamota"
+      ],
+      "etq": [
+        "Miel",
+        "Canela",
+        "Vainilla"
+      ]
+    },
+    {
+      "catalogoId": 177,
+      "recorte": "power-of-you.webp",
+      "glow": "#b8325f",
+      "ing": [
+        "maracuya",
+        "frangipani",
+        "vainilla",
+        "bergamota"
+      ],
+      "etq": [
+        "Maracuyá",
+        "Frangipani",
+        "Vainilla"
+      ]
+    }
+  ]
+}

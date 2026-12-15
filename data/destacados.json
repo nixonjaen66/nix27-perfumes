@@ -1,0 +1,117 @@
+{
+  "perfumes": [
+    {
+      "catalogoId": 247,
+      "recorte": "9pm-night-out-b.webp",
+      "glow": "#8e9bb8",
+      "foco": "50% 30%",
+      "cerca": true
+    },
+    {
+      "catalogoId": 317,
+      "recorte": "khamrah.webp",
+      "glow": "#e2993a",
+      "foco": "50% 30%",
+      "cerca": true
+    },
+    {
+      "catalogoId": 316,
+      "recorte": "../pasarela/khamrah-qahwa.webp",
+      "glow": "#d99a2b",
+      "foco": "50% 30%"
+    },
+    {
+      "catalogoId": 353,
+      "recorte": "yara.webp",
+      "glow": "#f0a7c0",
+      "foco": "50% 30%"
+    },
+    {
+      "catalogoId": 311,
+      "recorte": "asad.webp",
+      "glow": "#d4a73c",
+      "foco": "50% 30%",
+      "cerca": true
+    },
+    {
+      "catalogoId": 254,
+      "recorte": "cdn-intense-man.webp",
+      "glow": "#5b616e",
+      "foco": "50% 30%"
+    },
+    {
+      "catalogoId": 248,
+      "recorte": "9pm.webp",
+      "glow": "#7f8aa3",
+      "foco": "50% 30%"
+    },
+    {
+      "catalogoId": 283,
+      "recorte": "liquid-brun.webp",
+      "glow": "#b5633a",
+      "foco": "50% 30%"
+    },
+    {
+      "catalogoId": 1067,
+      "recorte": "eclaire.webp",
+      "glow": "#e3b59a",
+      "foco": "50% 30%"
+    },
+    {
+      "catalogoId": 294,
+      "recorte": "hawas-ice.webp",
+      "glow": "#5d6fc4",
+      "foco": "50% 30%",
+      "cerca": true
+    },
+    {
+      "catalogoId": 346,
+      "recorte": "mayar-b.webp",
+      "glow": "#e7b2c0",
+      "foco": "50% 30%",
+      "cerca": true
+    },
+    {
+      "catalogoId": 342,
+      "recorte": "badee-sublime.webp",
+      "glow": "#c8472f",
+      "foco": "50% 30%"
+    },
+    {
+      "catalogoId": 249,
+      "recorte": "../pasarela/supremacy.webp",
+      "glow": "#9aa0a8",
+      "foco": "50% 30%"
+    },
+    {
+      "catalogoId": 314,
+      "recorte": "hayaati.webp",
+      "glow": "#6b6b86",
+      "foco": "50% 30%"
+    },
+    {
+      "catalogoId": 331,
+      "recorte": "cdn-maleka.webp",
+      "glow": "#9a73c9",
+      "foco": "50% 30%"
+    },
+    {
+      "catalogoId": 257,
+      "recorte": "cdn-sillage.webp",
+      "glow": "#aeb7c4",
+      "foco": "50% 30%"
+    },
+    {
+      "catalogoId": 352,
+      "recorte": "yara-tous.webp",
+      "glow": "#f59a1f",
+      "foco": "50% 30%"
+    },
+    {
+      "catalogoId": 349,
+      "recorte": "yara-candy.webp",
+      "glow": "#e8457f",
+      "foco": "50% 30%"
+    }
+  ]
+}

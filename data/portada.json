@@ -1,0 +1,16 @@
+{
+  "perfumes": [
+    {
+      "recorte": "city-of-stars.webp",
+      "nombre": "Louis Vuitton City of Stars"
+    },
+    {
+      "recorte": "le-male-elixir.webp",
+      "catalogoId": 219
+    },
+    {
+      "recorte": "born-in-roma-intense.webp",
+      "catalogoId": 237
+    }
+  ]
+}

@@ -528,6 +528,13 @@
         pintarPedido();
         if (esInicio) iniciarInicio(Array.isArray(res[2]) ? res[2] : []);
         if (esPerfume) pintarPaginaPerfume();
+        root.NIX_DATA = {
+          porId: porId, enlace: enlacePerfume, precio: htmlPrecio, esc: escapar,
+          actual: esPerfume ? (porSlug[new root.URLSearchParams(root.location.search).get('p') || ''] || porId[new root.URLSearchParams(root.location.search).get('id') || ''] || null) : null,
+          notas: function (p) { var f = fichas[claveFicha(p)]; return (f && f.notas) || null; },
+          fotoNota: function (n) { var s = slugNota(n); return FOTOS_NOTA[s] ? s : null; }
+        };
+        doc.dispatchEvent(new root.CustomEvent('nix:listo'));
       }).catch(function (err) {
         if (root.console) root.console.error(err);
         var e = $('error');
