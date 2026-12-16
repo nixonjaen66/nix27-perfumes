@@ -13378,5 +13378,16 @@
       "Gel de ducha 100 ml",
       "Body spray perfumado 200 ml"
     ]
+  },
+  {
+    "id": 1106,
+    "nombre": "Wolf",
+    "marca": "Rayhaan",
+    "genero": "Masculino",
+    "categoria": "Árabe",
+    "tipo": "Sellado",
+    "precio": 22500,
+    "imagen": "/perfumes/masculino/arabes/rayhaan-wolf.jpg",
+    "descripcion": "Perfume árabe de Rayhaan de 100 ml, en caja negra con un lobo dorado."
   }
 ]

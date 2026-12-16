@@ -414,3 +414,11 @@ main,footer,.navbar{position:relative;z-index:1}
 .destacados .pieza__dorso .btn-agregar{color:#fff!important;border-color:#fff!important}
 .destacados .pieza__dorso .btn-agregar:hover{background:#fff!important;color:#0B1F4A!important}
 .destacados .pieza:focus-visible .pieza__cara{outline-color:#0B1F4A}
+
+/* ===== Cronómetro de descuentos ===== */
+.cuenta{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
+.cuenta div{min-width:74px;padding:10px 12px 8px;border-radius:14px;background:#0B1F4A;color:#fff;text-align:center;box-shadow:0 8px 20px rgba(11,31,74,.18)}
+.cuenta b{display:block;font:600 1.9rem/1 var(--display,serif);font-variant-numeric:tabular-nums;color:#F0D68A}
+.cuenta span{display:block;margin-top:4px;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:#c9d3ea}
+#ofertas .fila__cab h2{color:#0B1F4A}
+@media(max-width:520px){.cuenta div{min-width:62px;padding:8px 8px 6px}.cuenta b{font-size:1.5rem}}

@@ -30,6 +30,7 @@
     return true;
   }
   function enOferta(p) { return p.precio != null && p.precioAntes != null && p.precioAntes > p.precio; }
+  function esOferta(p) { return enOferta(p) || p.of === true; }
   // "Nuevo" = recién agregado a la página: sale como nuevo los días indicados en config.js desde "nuevoDesde"
   function esNuevo(p, ahora) {
     if (!p.nuevoDesde) return false; // "nuevo": true ya no se usa: así nada se queda en Nuevos para siempre
@@ -61,7 +62,7 @@
       if (e.tipo !== 'todos' && p.tipo !== e.tipo) return false;
       if (e.tipo === 'todos' && (esCorporal(p) || esCombo(p)) && !terminos.length && e.marca === 'todas') return false;
       if (e.marca !== 'todas' && p.marca !== e.marca) return false;
-      if (e.especial === 'oferta' && !enOferta(p)) return false;
+      if (e.especial === 'oferta' && !esOferta(p)) return false;
       if (e.especial === 'nuevo' && !esNuevo(p)) return false;
       if (terminos.length) {
         var pajar = normalizar([p.marca, p.nombre, p.categoria, p.tipo, p.linea || '', p._inspirado || '', esCorporal(p) ? 'cuidado corporal' : '', esCombo(p) ? 'combo regalo ' + (p.contenido || []).join(' ') : '', esSet(p) ? 'set estuche regalo ' + (p.contenido || []).join(' ') : '', textoFicha(fichas && fichas[claveFicha(p)])].join(' '));
@@ -502,6 +503,7 @@
         fichas = res[1] && typeof res[1] === 'object' ? res[1] : {};
         todos = res[0].filter(esVisible);
         if (root.NIX_BLACK) root.NIX_BLACK.aplicar(todos); // Black November (js/blackfriday.js)
+        if (root.NIX_OFERTAS) root.NIX_OFERTAS.aplicar(todos); // Descuentos por tiempo limitado (js/ofertas.js)
         todos.forEach(function (p) {
           porId[p.id] = p;
           var s = slug(p);
@@ -555,7 +557,7 @@
     }
     // Muestra los enlaces de Nuevos y Ofertas solo si hay perfumes marcados
     function marcarSecciones() {
-      var hay = { nuevos: todos.some(function (p) { return esNuevo(p); }), ofertas: todos.some(enOferta), sets: todos.some(esSet), corporal: todos.some(esCorporal), regalos: todos.some(esCombo), alternativas: todos.some(function (p) { return p._inspirado && p.imagen; }), decants: decants.length > 0 };
+      var hay = { nuevos: todos.some(function (p) { return esNuevo(p); }), ofertas: todos.some(esOferta), sets: todos.some(esSet), corporal: todos.some(esCorporal), regalos: todos.some(esCombo), alternativas: todos.some(function (p) { return p._inspirado && p.imagen; }), decants: decants.length > 0 };
       doc.querySelectorAll('[data-solo]').forEach(function (el) { el.hidden = !hay[el.getAttribute('data-solo')]; });
       if ($('g-especial')) $('g-especial').hidden = !(hay.nuevos || hay.ofertas);
     }
@@ -679,11 +681,11 @@
     }
     function pintarFilasEspeciales() {
       var nuevos = todos.filter(function (p) { return esNuevo(p); }).sort(function (a, b) { return String(b.nuevoDesde || '').localeCompare(String(a.nuevoDesde || '')) || b.id - a.id; });
-      var ofertas = ordenar(todos.filter(enOferta), 'marca').sort(function (a, b) { return descuento(b) - descuento(a); });
+      var ofertas = ordenar(todos.filter(esOferta), 'marca').sort(function (a, b) { return descuento(b) - descuento(a); });
       $('nuevos').hidden = !nuevos.length;
       $('ofertas').hidden = !ofertas.length;
       $('carril-nuevos').innerHTML = nuevos.slice(0, 16).map(tarjeta).join('');
-      $('carril-ofertas').innerHTML = ofertas.slice(0, 16).map(tarjeta).join('');
+      $('carril-ofertas').innerHTML = ofertas.slice(0, 60).map(tarjeta).join('');
       var sets = todos.filter(esSet).sort(function (a, b) { return (b.imagen ? 1 : 0) - (a.imagen ? 1 : 0) || (b.id - a.id); });
       $('sets').hidden = !sets.length;
       $('carril-sets').innerHTML = sets.slice(0, 20).map(tarjeta).join('');
