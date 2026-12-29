@@ -422,3 +422,7 @@ main,footer,.navbar{position:relative;z-index:1}
 .cuenta span{display:block;margin-top:4px;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:#c9d3ea}
 #ofertas .fila__cab h2{color:#0B1F4A}
 @media(max-width:520px){.cuenta div{min-width:62px;padding:8px 8px 6px}.cuenta b{font-size:1.5rem}}
+
+/* Los ingredientes pasan por detrás del frasco: nunca tapan el perfume (las etiquetas de notas siguen encima) */
+.pasarela__escena{z-index:3}
+.pasarela__ing--f{z-index:2}

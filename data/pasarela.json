@@ -66,6 +66,23 @@
       ]
     },
     {
+      "catalogoId": 191,
+      "recorte": "valentino-voce-viva-intensa.webp",
+      "glow": "#e8a07a",
+      "ing": [
+        "azahar",
+        "mandarina",
+        "vainilla",
+        "bergamota",
+        "musgo"
+      ],
+      "etq": [
+        "Azahar",
+        "Mandarina",
+        "Vainilla"
+      ]
+    },
+    {
       "catalogoId": 986,
       "recorte": "naxos.webp",
       "glow": "#cfd8c4",

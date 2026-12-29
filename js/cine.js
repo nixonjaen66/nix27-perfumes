@@ -94,7 +94,7 @@
       var E = D.esc;
       esc.innerHTML = L.map(function (o) { return '<div class="pasarela__f" style="--g:' + o.x.glow + '"><img src="assets/pasarela/' + o.x.recorte + '" alt="' + E(o.p.marca + ' ' + o.p.nombre) + '"></div>'; }).join('');
       inf.innerHTML = L.map(function (o) { return '<div class="pasarela__t"><small>' + E(o.p.marca) + '</small><strong>' + E(o.p.nombre) + '</strong><a class="btn btn--oro" href="' + D.enlace(o.p) + '">Ver este perfume</a></div>'; }).join('');
-      var FR = ['La estela <em>se queda</em> cuando vos te vas.', 'Un aroma que <em>se nota</em> al entrar.', 'Elegí el que <em>te represente.</em>', 'Fresco, <em>intenso</em>, inolvidable.', 'Para que <em>te recuerden.</em>', 'Una nota que <em>no se olvida.</em>'];
+      var FR = ['La estela <em>se queda</em> cuando vos te vas.', 'Un aroma que <em>se nota</em> al entrar.', 'Elegí el que <em>te represente.</em>', 'Fresco, <em>intenso</em>, inolvidable.', 'Para que <em>te recuerden.</em>', 'Una nota que <em>no se olvida.</em>', 'Tu firma, <em>sin decir nada.</em>', 'Que hable <em>por vos.</em>', 'Un aroma, <em>mil recuerdos.</em>', 'Lo que dejás <em>al pasar.</em>'];
       mar.innerHTML = L.map(function (o, i) { return '<span>' + FR[i % FR.length] + '</span>'; }).join('');
       pts.innerHTML = L.map(function () { return '<i></i>'; }).join('');
       var fs = esc.children, ts = inf.children, ms = mar.children, ds = pts.children, n = L.length, last = -1;
