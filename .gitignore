@@ -2,3 +2,7 @@
 _nuevas/
 perfumes_nuevos.xlsx
 REVISAR_NOTAS.txt
+
+# Material de redes y configuración local (no se publican)
+Claude outputs/
+.claude/

@@ -70,7 +70,7 @@ export async function onRequest(context) {
 
   const tipo = p.tipo === 'Tester' ? ' (Tester)' : '';
   const titulo = p.nombre + ' de ' + p.marca + tipo + (p.precio != null ? ' · ' + precio(p.precio) : '');
-  const descripcion = (p.descripcion ? p.descripcion + ' ' : '') + '100% original, envíos a todo Costa Rica. Pídelo por WhatsApp.';
+  const descripcion = (p.descripcion ? p.descripcion + ' ' : '') + '100% original, envíos a todo Costa Rica. Pedilo por WhatsApp.';
   const imagen = p.imagen ? url.origin + '/assets' + encodeURI(p.imagen) : url.origin + '/assets/marca/og-image.jpg';
   const enlace = enlaceOficial(url.origin, slugPedido || slug(p));
   // Datos de producto para Google (precio, marca, foto)

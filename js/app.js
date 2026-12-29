@@ -543,9 +543,9 @@
         if (!e) return;
         e.hidden = false;
         e.innerHTML = '<strong>No se pudo cargar el catálogo.</strong><br>' +
-          'Si abriste el archivo con doble clic, el navegador lo bloquea. Abre la carpeta con un servidor local ' +
+          'Si abriste el archivo con doble clic, el navegador lo bloquea. Abrí la carpeta con un servidor local ' +
           '(por ejemplo la extensión <em>Live Server</em> de VS Code, o <code>python -m http.server</code>) ' +
-          'o súbela a tu hosting. Verifica también que <code>data/catalogo.json</code> exista y no tenga errores de comas.';
+          'o subila a tu hosting. Verificá también que <code>data/catalogo.json</code> exista y no tenga errores de comas.';
       });
     }
     function limpiarPedidoInvalido() {
@@ -717,7 +717,7 @@
       $('regalos-tabs').querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-pressed', Number(b.getAttribute('data-tope')) === regalo.tope ? 'true' : 'false'); });
       $('regalos-para').querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-para') === regalo.para ? 'true' : 'false'); });
       $('carril-regalos').innerHTML = lista.length ? lista.map(tarjeta).join('') :
-        '<p class="regalos__vacio">No hay regalos armados en este rango todavía. Escríbenos y te armamos uno a tu medida.</p>';
+        '<p class="regalos__vacio">No hay regalos armados en este rango todavía. Escribinos y te armamos uno a tu medida.</p>';
       $('carril-regalos').scrollLeft = 0;
       pintarFavoritos();
     }
@@ -830,7 +830,7 @@
       var f = fichas[claveFicha(p)];
       doc.title = p.nombre + ' de ' + p.marca + (p.tipo === 'Tester' ? ' (Tester)' : '') + ' | ' + cfg.tienda;
       var meta = doc.querySelector('meta[name="description"]');
-      if (meta) meta.setAttribute('content', p.marca + ' ' + p.nombre + '. ' + (p.descripcion || '') + ' Pídelo por WhatsApp.');
+      if (meta) meta.setAttribute('content', p.marca + ' ' + p.nombre + '. ' + (p.descripcion || '') + ' Pedilo por WhatsApp.');
 
       var generoTxt = ETIQUETA_GENERO[p.genero] || p.genero;
       var atajoGenero = p.genero === 'Femenino' ? 'genero:mujer' : p.genero === 'Masculino' ? 'genero:hombre' : '';
@@ -912,8 +912,8 @@
         var datos = { title: p.nombre + ' de ' + p.marca, text: p.nombre + ' de ' + p.marca + (p.precio != null ? ' · ' + formatoPrecio(p.precio, cfg.moneda) : ''), url: enlace };
         if (root.navigator.share) { root.navigator.share(datos).catch(function () {}); return; }
         var copiado = function () { avisar('Enlace copiado'); };
-        if (root.navigator.clipboard) root.navigator.clipboard.writeText(enlace).then(copiado, function () { root.prompt('Copia el enlace:', enlace); });
-        else root.prompt('Copia el enlace:', enlace);
+        if (root.navigator.clipboard) root.navigator.clipboard.writeText(enlace).then(copiado, function () { root.prompt('Copiá el enlace:', enlace); });
+        else root.prompt('Copiá el enlace:', enlace);
       });
       $('cant-menos').addEventListener('click', function () { ponerCant(cant - 1); });
       $('cant-mas').addEventListener('click', function () { ponerCant(cant + 1); });
@@ -1081,7 +1081,7 @@
       var ids = Object.keys(carrito).filter(function (id) { return porId[id]; });
       var lista = $('carrito-lista'), pie = $('carrito-pie');
       if (!ids.length) {
-        lista.innerHTML = '<div class="panel__vacio">Aún no has agregado perfumes.<br>Elige los que te gusten y aparecerán aquí.</div>';
+        lista.innerHTML = '<div class="panel__vacio">Todavía no agregaste perfumes.<br>Elegí los que te gusten y aparecerán aquí.</div>';
         pie.innerHTML = '';
         return;
       }
@@ -1099,7 +1099,7 @@
           '</div></div>';
       }).join('');
       var aviso = t.sinPrecio ? '<small>' + t.sinPrecio + (t.sinPrecio === 1 ? ' perfume' : ' perfumes') + ' sin precio: lo confirmamos por WhatsApp.</small>' : '';
-      aviso += '<small>Puedes pagar en efectivo, SINPE Móvil o transferencia bancaria. Confirmamos el método por WhatsApp.</small>';
+      aviso += '<small>Podés pagar en efectivo, SINPE Móvil o transferencia bancaria. Confirmamos el método por WhatsApp.</small>';
       pie.innerHTML = '<div class="total"><span>Total</span><strong>' + formatoPrecio(t.total, cfg.moneda) + '</strong></div>' + aviso +
         '<a class="btn btn-wa" href="' + wa(mensajeWhatsApp(carrito, porId, cfg)) + '" target="_blank" rel="noopener">Enviar pedido por WhatsApp</a>' +
         '<button class="link-vaciar" type="button" id="btn-vaciar">Vaciar pedido</button>';
@@ -1118,7 +1118,7 @@
       if (!lista) return;
       var items = favoritos.map(function (id) { return porId[id]; }).filter(Boolean);
       if (!items.length) {
-        lista.innerHTML = '<div class="panel__vacio">Todavía no tienes favoritos.<br>Toca el corazón de un perfume para guardarlo aquí.</div>';
+        lista.innerHTML = '<div class="panel__vacio">Todavía no tenés favoritos.<br>Tocá el corazón de un perfume para guardarlo aquí.</div>';
         pie.innerHTML = '';
         return;
       }
@@ -1140,7 +1140,7 @@
       { k: 'para', t: '¿Para quién es?', o: [['mujer', 'Para ella'], ['hombre', 'Para él'], ['todos', 'Me da igual / unisex']] },
       { k: 'momento', t: '¿Cuándo lo vas a usar más?', o: [['dia', 'De día, trabajo o clases'], ['noche', 'De noche y salidas'], ['siempre', 'Para todo']] },
       { k: 'estilo', t: '¿Qué tipo de aroma te gusta?', o: [['fresco', 'Fresco y cítrico'], ['dulce', 'Dulce y goloso'], ['floral', 'Floral y delicado'], ['intenso', 'Amaderado e intenso']] },
-      { k: 'tope', t: '¿Cuánto quieres invertir?', o: [['30000', 'Hasta ₡30.000'], ['45000', 'Hasta ₡45.000'], ['70000', 'Hasta ₡70.000'], ['0', 'Sin límite']] }
+      { k: 'tope', t: '¿Cuánto querés invertir?', o: [['30000', 'Hasta ₡30.000'], ['45000', 'Hasta ₡45.000'], ['70000', 'Hasta ₡70.000'], ['0', 'Sin límite']] }
     ];
     var respuestas = {}, paso = 0;
     function pintarTest() {
@@ -1161,7 +1161,7 @@
       var lista = recomendar(todos, r, 6);
       cuerpo.innerHTML = '<p class="test__paso">Tu resultado</p><h3 class="test__pregunta">Estos te van a encantar</h3>' +
         (lista.length ? '<div class="test__resultados">' + lista.map(tarjeta).join('') + '</div>' :
-          '<p class="panel__vacio">No encontramos perfumes con esas respuestas. Prueba con otro presupuesto.</p>') +
+          '<p class="panel__vacio">No encontramos perfumes con esas respuestas. Probá con otro presupuesto.</p>') +
         '<div class="test__fin"><button type="button" class="btn btn--linea-azul" data-test-reiniciar>Volver a empezar</button>' +
         '<a class="btn btn--azul" href="' + wa('Hola, hice el test de la página y me interesa: ' + lista.map(function (p) { return p.marca + ' ' + p.nombre; }).join(', ') + '. ¿Me ayudan a elegir?') + '" target="_blank" rel="noopener"><svg class="ico"><use href="#i-wa"/></svg>Pedir ayuda por WhatsApp</a></div>';
       pintarFavoritos();
@@ -1184,7 +1184,7 @@
       var e = estadoInicial(); e.q = q;
       var r = relevancia(ordenar(filtrar(todos, e, fichas), 'marca'), q);
       if (!r.length) {
-        cuerpo.innerHTML = '<p class="buscador__vacio">No encontramos «' + escapar(q) + '».<br>Escríbenos por WhatsApp y te decimos si lo podemos conseguir.</p>';
+        cuerpo.innerHTML = '<p class="buscador__vacio">No encontramos «' + escapar(q) + '».<br>Escribinos por WhatsApp y te decimos si lo podemos conseguir.</p>';
         return;
       }
       cuerpo.innerHTML = '<p class="buscador__titulo">' + (r.length === 1 ? '1 resultado' : r.length + ' resultados') + '</p>' +
@@ -1392,7 +1392,7 @@
       caja.hidden = false;
       caja.innerHTML = '<strong>No se encuentran las fotos.</strong><br>' +
         'La página está buscando la foto en <code>' + escapar(ruta) + '</code>.<br>' +
-        'Revisa que la carpeta <code>assets</code> esté en la misma carpeta que <code>index.html</code> y que dentro tenga la carpeta <code>perfumes</code>. ' +
+        'Revisá que la carpeta <code>assets</code> esté en la misma carpeta que <code>index.html</code> y que dentro tenga la carpeta <code>perfumes</code>. ' +
         'En GitHub, las mayúsculas y minúsculas de los nombres deben coincidir.';
     }, true);
 

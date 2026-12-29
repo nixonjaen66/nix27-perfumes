@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Perfume | nix27_perfumes</title>
-  <meta name="description" content="Catálogo de perfumes de diseñador, árabes y de nicho, sellados y testers. Elige tus perfumes y haz tu pedido por WhatsApp.">
+  <meta name="description" content="Catálogo de perfumes de diseñador, árabes y de nicho, sellados y testers. Elegí tus perfumes y hacé tu pedido por WhatsApp.">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#050F24">
   <meta name="theme-color" content="#06122A" media="(prefers-color-scheme: dark)">
@@ -12,7 +12,7 @@
   <meta property="og:locale" content="es_CR">
   <meta property="og:type" content="website">
   <meta property="og:title" content="nix27_perfumes | Perfumes de diseñador, árabes y de nicho">
-  <meta property="og:description" content="Elige tus perfumes y haz tu pedido por WhatsApp.">
+  <meta property="og:description" content="Elegí tus perfumes y hacé tu pedido por WhatsApp.">
   <meta property="og:image" content="https://nix27-perfumes.pages.dev/assets/marca/og-image.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -51,7 +51,7 @@
 <a class="saltar" href="#contenido">Saltar al contenido</a>
 
 <div class="aviso-top">
-  <p>Elige tus perfumes y haz tu pedido por WhatsApp <a href="#" data-wa data-wa-tipo="consulta"><span data-tel>+506 7214 0221</span></a></p>
+  <p>Elegí tus perfumes y hacé tu pedido por WhatsApp <a href="#" data-wa data-wa-tipo="consulta"><span data-tel>+506 7214 0221</span></a></p>
 </div>
 
 <header class="navbar" id="navbar">
@@ -76,12 +76,10 @@
           <a href="index.html#catalogo" data-filtro="categoria:Árabe">Árabes</a>
           <a href="index.html#catalogo" data-filtro="categoria:Nicho">Nicho</a>
           <a href="index.html#catalogo" data-filtro="tipo:Tester">Testers</a>
-          <a href="index.html#regalos" data-solo="regalos" hidden>Regalos por presupuesto</a>
       <a href="index.html#sets" data-solo="sets" hidden>Sets y estuches</a>
           <a href="index.html#catalogo" data-filtro="todo:1">Ver todo el catálogo</a>
         </div>
       </div>
-      <a href="index.html#regalos" data-solo="regalos" hidden>Regalos</a>
       <a href="index.html#corporal" data-solo="corporal" hidden>Corporal</a>
       <a href="index.html?test=1" data-abrir-test>Test</a>
       <a href="index.html#como-pedir">Cómo pedir</a>
@@ -132,7 +130,6 @@
       <a href="index.html#catalogo" data-filtro="categoria:Árabe">Árabes</a>
       <a href="index.html#catalogo" data-filtro="categoria:Nicho">Nicho</a>
       <a href="index.html#catalogo" data-filtro="tipo:Tester">Testers</a>
-      <a href="index.html#regalos" data-solo="regalos" hidden>Regalos por presupuesto</a>
       <a href="index.html#sets" data-solo="sets" hidden>Sets y estuches</a>
       <a href="index.html#corporal" data-solo="corporal" hidden>Cuidado corporal</a>
     </div>
@@ -144,7 +141,7 @@
       <a href="#" data-wa data-wa-tipo="consulta">Contáctanos</a>
     </div>
     <div class="pie__col">
-      <h3>Síguenos</h3>
+      <h3>Seguinos</h3>
       <div class="redes">
         <a class="red" href="#" data-ig target="_blank" rel="noopener" aria-label="Instagram"><svg class="ico"><use href="#i-ig"/></svg></a>
         <a class="red" href="#" data-wa data-wa-tipo="consulta" aria-label="WhatsApp"><svg class="ico"><use href="#i-wa"/></svg></a>
@@ -226,13 +223,13 @@
     if (!window.__nix27) faltan.push('js/app.js');
     if (faltan.length) {
       avisarFallo('<strong>La página no pudo cargar su código.</strong><br>No se encontró o tiene un error: <code>' + faltan.join(', ') +
-        '</code>. Revisa que esos archivos existan en esas carpetas. Pulsa F12 y abre la pestaña Console para ver el mensaje en rojo.');
+        '</code>. Revisá que esos archivos existan en esas carpetas. Pulsá F12 y abrí la pestaña Console para ver el mensaje en rojo.');
       return;
     }
     setTimeout(function () {
       var g = document.getElementById('grid'), e = document.getElementById('error');
       if (g && !g.children.length && e && e.hidden) {
-        avisarFallo('<strong>No se pudieron mostrar los perfumes.</strong><br>Pulsa F12, abre la pestaña Console y revisa el mensaje en rojo.');
+        avisarFallo('<strong>No se pudieron mostrar los perfumes.</strong><br>Pulsá F12, abrí la pestaña Console y revisá el mensaje en rojo.');
       }
     }, 3000);
   });
